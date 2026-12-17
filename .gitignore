@@ -1,23 +1,28 @@
-# Ignore virtual environment directory
+# Virtual environment
 venv/
+.env
 
-# Ignore Roboflow or other downloaded datasets
+# Dataset dan data hasil olahan (besar)
 dataset/
-
-# Ignore training output directories
+crops/
+galeri/
+foto_uji/
 runs/
 
-# Ignore Python cache files and directories
+# Python cache
 __pycache__/
-*.pyc   # Compiled Python files
-*.pyo   # Optimized Python files
-*.pyd   # Windows DLL files for Python
+*.pyc
+*.pyo
+*.pyd
 
-# Ignore Jupyter notebook checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
-# Ignore macOS system files
+# Log
+*.log
+
+# Sistem
 .DS_Store
 
-# Ignore YOLOv8 model weights
+# Bobot model YOLO
 yolov8n.pt
